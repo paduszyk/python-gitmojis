@@ -18,7 +18,7 @@ repos:
           - --no-sort-keys
       - id: trailing-whitespace
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: 'v0.24.2'
+    rev: 'v0.25.0'
     hooks:
     - id: markdownlint-cli2
   - repo: https://github.com/psf/black-pre-commit-mirror
@@ -26,14 +26,14 @@ repos:
     hooks:
       - id: black
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: 'v2.4.1'
+    rev: 'v2.5.0'
     hooks:
       - id: mypy
         exclude: '^(?:(?!src).)*$'
         additional_dependencies:
           - types-requests
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: 'v0.17.7'
+    rev: 'v0.17.8'
     hooks:
       - id: ruff
         args:
